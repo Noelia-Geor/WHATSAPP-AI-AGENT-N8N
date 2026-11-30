@@ -1,4 +1,8 @@
-# 🤖 GEOR — Agente de IA para WhatsApp (n8n)
+<p align="center">
+  <img src="docs/geor-cabecera.svg" width="100%" alt="GEOR, agente de IA para WhatsApp en producción desde el 29/09/2026: WhatsApp, webhook protegido, n8n, OpenAI con salida JSON, validación en código y envío.">
+</p>
+
+# GEOR — Agente de IA para WhatsApp (n8n)
 
 Agente conversacional para el WhatsApp de un negocio: atiende a los clientes, entiende lo que necesitan, recoge sus datos, **avisa a una persona del equipo cuando hace falta** y deja todo registrado.
 
@@ -113,3 +117,7 @@ flowchart LR
 ---
 
 Hecho por **Noelia Soto** · [LinkedIn](https://www.linkedin.com/in/noeliasotovega) · [GitHub](https://github.com/Noelia-Geor)
+
+---
+
+Hecho por [Noelia Soto Vega](https://github.com/Noelia-Geor) · [noeliasotovega.tech](https://noeliasotovega.tech)
